@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>安全访问跳转</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f7f7f9;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+            padding: 24px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+            width: 85%;
+            max-width: 320px;
+        }
+        .qr-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            margin: 0 auto;
+            /* 关键属性：确保 iOS 和微信内置浏览器中长按一定能呼出识别菜单 */
+            -webkit-touch-callout: default !important;
+            pointer-events: auto !important;
+        }
+        .tip-box {
+            margin-top: 20px;
+        }
+        .tip-text {
+            font-size: 15px;
+            font-weight: 500;
+            color: #222222;
+            margin: 0 0 4px 0;
+        }
+        .sub-text {
+            font-size: 12px;
+            color: #888888;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="qr-image" src="./second-qrcode.jpg" alt="请长按识别">
+        <div class="tip-box">
+            <p class="tip-text">长按上方二维码识别</p>
+            <p class="sub-text">或截屏保存到相册识别</p>
+        </div>
+    </div>
+</body>
+</html>
