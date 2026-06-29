@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>安全访问跳转</title>
     <style>
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
         body {
             margin: 0;
             padding: 0;
@@ -21,34 +19,36 @@
         }
         .container {
             text-align: center;
-            padding: 24px;
+            /* 👇 修改点：大幅减小了白边内边距 (从 24px 改为 10px) */
+            padding: 10px; 
             background: #ffffff;
             border-radius: 16px;
             box-shadow: 0 8px 24px rgba(0,0,0,0.04);
-            width: 85%;
-            max-width: 320px;
+            /* 👇 修改点：让卡片宽度撑满手机屏幕 (从 85% 改为 96%)，并放宽最大限制 */
+            width: 96%; 
+            max-width: 500px; 
         }
         .qr-image {
             width: 100%;
             height: auto;
             display: block;
-            border-radius: 12px;
+            border-radius: 10px;
             margin: 0 auto;
-            /* 关键属性：确保 iOS 和微信内置浏览器中长按一定能呼出识别菜单 */
             -webkit-touch-callout: default !important;
             pointer-events: auto !important;
         }
         .tip-box {
-            margin-top: 20px;
+            margin-top: 15px;
+            margin-bottom: 5px;
         }
         .tip-text {
-            font-size: 15px;
+            font-size: 16px;
             font-weight: 500;
             color: #222222;
             margin: 0 0 4px 0;
         }
         .sub-text {
-            font-size: 12px;
+            font-size: 13px;
             color: #888888;
             margin: 0;
         }
@@ -58,7 +58,7 @@
     <div class="container">
         <img class="qr-image" src="./second-qrcode.jpg" alt="请长按识别">
         <div class="tip-box">
-            <p class="tip-text">长按上方二维码识别</p>
+            <p class="tip-text">长按上方图片识别二维码</p>
             <p class="sub-text">或截屏保存到相册识别</p>
         </div>
     </div>
